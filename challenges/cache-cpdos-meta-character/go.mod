@@ -1,6 +1,6 @@
 module github.com/cerberauth/api-vulns-challenges/challenges/cache-cpdos-meta-character
 
-go 1.26
+go 1.27
 
 require github.com/spf13/cobra v1.10.2 // indirect
 
