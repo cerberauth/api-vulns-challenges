@@ -1,6 +1,6 @@
 module github.com/cerberauth/api-vulns-challenges/challenges/jwt-issuer-not-validated
 
-go 1.26
+go 1.27
 
 require github.com/golang-jwt/jwt/v5 v5.3.1
 

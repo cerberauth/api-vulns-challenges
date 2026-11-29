@@ -1,6 +1,6 @@
 module github.com/cerberauth/api-vulns-challenges/challenges/proxy-http2-authority-spoofing
 
-go 1.26.0
+go 1.27
 
 require golang.org/x/net v0.59.0
 
