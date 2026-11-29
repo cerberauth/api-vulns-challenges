@@ -117,3 +117,81 @@ jobs:
         run: |
           echo "No vulnerabilities found in ${{ matrix.scan.challenge }}"
           exit 1
+
+  vulnapi-cli-scans:
+    runs-on: ubuntu-latest
+
+    strategy:
+      fail-fast: false
+      matrix:
+        scan:
+          - challenge: "jwt-missing-expiry"
+            scan: "jwt.missing_expiry"
+            target: 'curl http://localhost:8080 -H "Authorization: Bearer $TOKEN"'
+          - challenge: "jwt-long-lifetime"
+            scan: "jwt.long_lifetime"
+            target: 'curl http://localhost:8080 -H "Authorization: Bearer $TOKEN"'
+          - challenge: "jwt-claim-removal"
+            scan: "jwt.claim_removal"
+            target: 'curl http://localhost:8080 -H "Authorization: Bearer $TOKEN" --jwt-secret claim-removal-dev-key'
+          - challenge: "jwt-scope-not-validated"
+            scan: "jwt.scope_not_validated"
+            target: 'curl -X POST http://localhost:8080/orders -H "Authorization: Bearer $TOKEN" -d ''{"item": "book"}'' --jwt-secret scope-dev-key'
+          - challenge: "jwt-issuer-not-validated"
+            scan: "jwt.issuer_not_validated"
+            target: 'curl http://localhost:8080 -H "Authorization: Bearer $TOKEN" --jwt-other-issuer-token "$OTHER_TOKEN"'
+          - challenge: "jwt-hmac-confusion"
+            scan: "jwt.hmac_confusion"
+            target: 'curl http://localhost:8080 -H "Authorization: Bearer $TOKEN" --jwt-public-key http://localhost:8080/public-key'
+          - challenge: "auth-unauthenticated-endpoint"
+            scan: "broken_authentication.authentication_bypass"
+            target: "openapi http://localhost:8080/openapi.json --token-stdin"
+          - challenge: "tls-certificate-misconfiguration"
+            scan: "tls.*"
+            target: "curl https://localhost:8080 -k"
+          - challenge: "tls-http-accepted"
+            scan: "tls.*"
+            target: "curl https://localhost:8080 -k"
+          - challenge: "tls-known-cves"
+            scan: "tls.*"
+            target: "curl https://localhost:8080 -k"
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Setup Go environment
+        uses: actions/setup-go@v7
+        with:
+          go-version: ${{ env.GO_VERSION }}
+
+      - name: Install VulnAPI
+        run: go install github.com/cerberauth/vulnapi@latest
+
+      - name: Get the tokens
+        working-directory: ./challenges/${{ matrix.scan.challenge }}
+        run: |
+          if grep -q '"jwt"' main.go || grep -q 'NewJwtCmd' main.go; then
+            echo "TOKEN=$(go run main.go jwt)" >> $GITHUB_ENV
+          fi
+          if grep -q 'other-issuer-jwt' main.go; then
+            echo "OTHER_TOKEN=$(go run main.go other-issuer-jwt)" >> $GITHUB_ENV
+          fi
+
+      - name: Run the challenge
+        working-directory: ./challenges/${{ matrix.scan.challenge }}
+        run: |
+          go install
+          nohup go run main.go serve --port 8080 > >(tee stdout.log) 2> >(tee stderr.log >&2) &
+          sleep 5
+
+      - name: VulnAPI
+        id: vulnapi
+        continue-on-error: true
+        run: |
+          eval "vulnapi scan ${{ matrix.scan.target }} --scans '${{ matrix.scan.scan }}' --no-progress" <<< "$TOKEN"
+
+      - name: Check for vulnerabilities
+        if: ${{ steps.vulnapi.outcome != 'failure' }}
+        run: |
+          echo "No vulnerabilities found in ${{ matrix.scan.challenge }}"
+          exit 1
