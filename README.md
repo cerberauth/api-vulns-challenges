@@ -58,6 +58,7 @@ The following challenges are available in this repository:
 - [Mass Assignment Read-Only Properties](challenges/mass-assignment-readonly)
 - [OpenAPI Response Conformance](challenges/openapi-response-conformance)
 - [OIDC Authorization Server Posture](challenges/oidc-authorization-server-posture)
+- [MCP Server Misconfiguration](challenges/mcp-server-misconfiguration)
 - [Unauthenticated Endpoint](challenges/auth-unauthenticated-endpoint)
 - [Cache Conditional Validators](challenges/cache-conditional-validators)
 - [Cache Control Directive Validation](challenges/cache-control-directive-validation)
