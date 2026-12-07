@@ -65,6 +65,7 @@ The following challenges are available in this repository:
 - [Cache Poisoning URL Parser Discrepancy](challenges/cache-poisoning-url-parser-discrepancy)
 - [Cache Poisoning via Request Smuggling](challenges/cache-poisoning-request-smuggling)
 - [JWT JWS JSON Serialization](challenges/jwt-jws-json-serialization)
+- [JWT HMAC Confusion Key Formats](challenges/jwt-hmac-confusion-key-formats)
 - [Unauthenticated Endpoint](challenges/auth-unauthenticated-endpoint)
 - [Cache Conditional Validators](challenges/cache-conditional-validators)
 - [Cache Control Directive Validation](challenges/cache-control-directive-validation)
