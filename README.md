@@ -62,6 +62,7 @@ The following challenges are available in this repository:
 - [LLM Endpoint Misconfiguration](challenges/llm-endpoint-misconfiguration)
 - [OpenAPI Insecure Specification](challenges/openapi-insecure-spec)
 - [Cache Poisoning Unkeyed Input Impact](challenges/cache-poisoning-unkeyed-input-impact)
+- [Cache Poisoning URL Parser Discrepancy](challenges/cache-poisoning-url-parser-discrepancy)
 - [Unauthenticated Endpoint](challenges/auth-unauthenticated-endpoint)
 - [Cache Conditional Validators](challenges/cache-conditional-validators)
 - [Cache Control Directive Validation](challenges/cache-control-directive-validation)
