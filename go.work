@@ -20,6 +20,7 @@ use (
 	./challenges/cache-poisoning-key-collision
 	./challenges/cache-poisoning-parameter-cloaking
 	./challenges/cache-poisoning-unkeyed-header
+	./challenges/cache-poisoning-unkeyed-input-impact
 	./challenges/cache-sensitive-data-exposure
 	./challenges/cache-stale-directive-bypass
 	./challenges/cache-vary-misconfiguration
