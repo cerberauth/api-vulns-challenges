@@ -19,6 +19,7 @@ use (
 	./challenges/cache-poisoning-fat-get
 	./challenges/cache-poisoning-key-collision
 	./challenges/cache-poisoning-parameter-cloaking
+	./challenges/cache-poisoning-request-smuggling
 	./challenges/cache-poisoning-unkeyed-header
 	./challenges/cache-poisoning-unkeyed-input-impact
 	./challenges/cache-poisoning-url-parser-discrepancy
