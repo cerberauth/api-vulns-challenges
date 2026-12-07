@@ -94,5 +94,6 @@ use (
 	./challenges/tls-http-accepted
 	./challenges/tls-known-cves
 	./challenges/verbose-errors-version-disclosure
+	./challenges/websocket-misconfigurations
 	./common
 )
