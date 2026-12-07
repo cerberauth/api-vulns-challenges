@@ -36,6 +36,7 @@ use (
 	./challenges/injection-command-reflected
 	./challenges/injection-xxe
 	./challenges/injection-crlf-response-splitting
+	./challenges/injection-ldap-xpath-header
 	./challenges/jwt-alg-none-bypass
 	./challenges/jwt-apple-token-relay
 	./challenges/jwt-blank-secret
