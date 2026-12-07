@@ -48,6 +48,7 @@ The following challenges are available in this repository:
 - [CRLF Response Splitting](challenges/injection-crlf-response-splitting)
 - [LDAP, XPath and Header Injection](challenges/injection-ldap-xpath-header)
 - [Open Redirect](challenges/open-redirect)
+- [SSRF Out-of-Band](challenges/ssrf-oast)
 - [Unauthenticated Endpoint](challenges/auth-unauthenticated-endpoint)
 - [Cache Conditional Validators](challenges/cache-conditional-validators)
 - [Cache Control Directive Validation](challenges/cache-control-directive-validation)
