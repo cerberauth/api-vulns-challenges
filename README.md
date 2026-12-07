@@ -42,6 +42,7 @@ The following challenges are available in this repository:
 - [Apollo GraphQL Server](challenges/apollo)
 - [Auth Not Verified](challenges/auth-not-verified)
 - [Exposed Files under a Base Path](challenges/exposed-files-base-path)
+- [SQL Injection Error-Based](challenges/injection-sql-error-based)
 - [Unauthenticated Endpoint](challenges/auth-unauthenticated-endpoint)
 - [Cache Conditional Validators](challenges/cache-conditional-validators)
 - [Cache Control Directive Validation](challenges/cache-control-directive-validation)

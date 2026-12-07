@@ -31,6 +31,7 @@ use (
 	./challenges/firebase-rtdb-rules
 	./challenges/firebase-storage-rules
 	./challenges/http-misconfigurations
+	./challenges/injection-sql-error-based
 	./challenges/jwt-alg-none-bypass
 	./challenges/jwt-apple-token-relay
 	./challenges/jwt-blank-secret
