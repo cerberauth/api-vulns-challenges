@@ -1,0 +1,76 @@
+# Clean document: no spec.* rule is triggered
+openapi: 3.0.3
+info:
+  title: Orders API
+  version: 1.0.0
+servers:
+- url: https://api.example.com/v1
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+  schemas:
+    Order:
+      type: object
+      additionalProperties: false
+      required:
+      - item
+      properties:
+        item:
+          type: string
+          maxLength: 100
+        tags:
+          type: array
+          maxItems: 20
+          items:
+            type: string
+            maxLength: 50
+security:
+- bearerAuth: []
+paths:
+  /orders:
+    get:
+      summary: List orders
+      responses:
+        '200':
+          description: The orders
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+    post:
+      summary: Create an order
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Order'
+      responses:
+        '201':
+          description: The order
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+  /orders/{orderId}:
+    parameters:
+    - name: orderId
+      in: path
+      required: true
+      schema:
+        type: string
+        format: uuid
+    get:
+      summary: Get an order
+      responses:
+        '200':
+          description: The order
+        '404':
+          description: Not found
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
