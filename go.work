@@ -85,5 +85,6 @@ use (
 	./challenges/tls-certificate-misconfiguration
 	./challenges/tls-http-accepted
 	./challenges/tls-known-cves
+	./challenges/verbose-errors-version-disclosure
 	./common
 )
