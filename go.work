@@ -82,5 +82,6 @@ use (
 	./challenges/tls-certificate-misconfiguration
 	./challenges/tls-http-accepted
 	./challenges/tls-known-cves
+	./challenges/webhook-signature-bypass
 	./common
 )
