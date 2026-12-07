@@ -53,6 +53,7 @@ The following challenges are available in this repository:
 - [GraphQL Misconfigurations](challenges/graphql-misconfigurations)
 - [gRPC Misconfigurations](challenges/grpc-misconfigurations)
 - [Missing Rate Limiting](challenges/rate-limit-missing)
+- [Response Sensitive Data Exposure](challenges/response-sensitive-data-exposure)
 - [Unauthenticated Endpoint](challenges/auth-unauthenticated-endpoint)
 - [Cache Conditional Validators](challenges/cache-conditional-validators)
 - [Cache Control Directive Validation](challenges/cache-control-directive-validation)
