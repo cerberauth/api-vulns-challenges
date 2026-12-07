@@ -70,6 +70,7 @@ use (
 	./challenges/jwt-weak-hmac-secret
 	./challenges/jwt-weak-rsa-key
 	./challenges/jwt-x5c-x5u-header-injection
+	./challenges/open-redirect
 	./challenges/proxy-cache-deception
 	./challenges/proxy-client-ip-spoofing
 	./challenges/proxy-cors-misconfiguration
