@@ -88,6 +88,7 @@ use (
 	./challenges/proxy-tls-misconfiguration
 	./challenges/proxy-waf-bypass
 	./challenges/ssrf-oast
+	./challenges/rate-limit-missing
 	./challenges/strong-api-key
 	./challenges/strong-http-basic
 	./challenges/tls-certificate-misconfiguration

@@ -51,6 +51,7 @@ The following challenges are available in this repository:
 - [SSRF Out-of-Band](challenges/ssrf-oast)
 - [GraphQL Misconfigurations](challenges/graphql-misconfigurations)
 - [gRPC Misconfigurations](challenges/grpc-misconfigurations)
+- [Missing Rate Limiting](challenges/rate-limit-missing)
 - [Unauthenticated Endpoint](challenges/auth-unauthenticated-endpoint)
 - [Cache Conditional Validators](challenges/cache-conditional-validators)
 - [Cache Control Directive Validation](challenges/cache-control-directive-validation)
