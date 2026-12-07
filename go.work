@@ -79,6 +79,7 @@ use (
 	./challenges/openapi-response-conformance
 	./challenges/oidc-authorization-server-posture
 	./challenges/mcp-server-misconfiguration
+	./challenges/llm-endpoint-misconfiguration
 	./challenges/proxy-cache-deception
 	./challenges/proxy-client-ip-spoofing
 	./challenges/proxy-cors-misconfiguration
