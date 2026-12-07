@@ -39,6 +39,7 @@ Every challenge server can run in two modes, toggled with the `--vulnerable` fla
 
 The following challenges are available in this repository:
 
+- [API Zombie Version](challenges/api-zombie-version)
 - [Apollo GraphQL Server](challenges/apollo)
 - [Auth Not Verified](challenges/auth-not-verified)
 - [Exposed Files under a Base Path](challenges/exposed-files-base-path)
