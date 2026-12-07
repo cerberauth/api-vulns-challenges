@@ -124,6 +124,7 @@ The following challenges are available in this repository:
 - [TLS HTTP Accepted](challenges/tls-http-accepted)
 - [TLS Known CVEs](challenges/tls-known-cves)
 - [TLS Weak DH](challenges/tls-weak-dh)
+- [Webhook Signature Bypass](challenges/webhook-signature-bypass)
 
 ## Contributing
 
