@@ -155,6 +155,7 @@ The following challenges are available in this repository:
 - [Verbose Errors and Version Disclosure](challenges/verbose-errors-version-disclosure)
 - [XXE In-Band](challenges/injection-xxe)
 - [WebSocket Misconfigurations](challenges/websocket-misconfigurations)
+- [Webhook Signature Bypass](challenges/webhook-signature-bypass)
 
 ## Contributing
 
