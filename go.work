@@ -78,6 +78,7 @@ use (
 	./challenges/mass-assignment-readonly
 	./challenges/openapi-response-conformance
 	./challenges/oidc-authorization-server-posture
+	./challenges/mcp-server-misconfiguration
 	./challenges/proxy-cache-deception
 	./challenges/proxy-client-ip-spoofing
 	./challenges/proxy-cors-misconfiguration
