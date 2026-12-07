@@ -41,6 +41,7 @@ The following challenges are available in this repository:
 
 - [Apollo GraphQL Server](challenges/apollo)
 - [Auth Not Verified](challenges/auth-not-verified)
+- [JWT Signature Malleability](challenges/jwt-signature-malleability)
 - [Unauthenticated Endpoint](challenges/auth-unauthenticated-endpoint)
 - [Cache Conditional Validators](challenges/cache-conditional-validators)
 - [Cache Control Directive Validation](challenges/cache-control-directive-validation)
