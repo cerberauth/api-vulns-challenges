@@ -49,6 +49,7 @@ The following challenges are available in this repository:
 - [LDAP, XPath and Header Injection](challenges/injection-ldap-xpath-header)
 - [Open Redirect](challenges/open-redirect)
 - [SSRF Out-of-Band](challenges/ssrf-oast)
+- [GraphQL Misconfigurations](challenges/graphql-misconfigurations)
 - [Unauthenticated Endpoint](challenges/auth-unauthenticated-endpoint)
 - [Cache Conditional Validators](challenges/cache-conditional-validators)
 - [Cache Control Directive Validation](challenges/cache-control-directive-validation)
