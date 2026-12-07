@@ -1,6 +1,7 @@
 go 1.27
 
 use (
+	./challenges/api-zombie-version
 	./challenges/auth-not-verified
 	./challenges/auth-unauthenticated-endpoint
 	./challenges/cache-conditional-validators
