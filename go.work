@@ -73,6 +73,7 @@ use (
 	./challenges/jwt-not-verified
 	./challenges/jwt-null-signature
 	./challenges/jwt-psychic-signature
+	./challenges/jwt-rsa-pkcs1-forgery
 	./challenges/jwt-scope-not-validated
 	./challenges/jwt-strong-eddsa-key
 	./challenges/jwt-timestamp-tampering
