@@ -22,6 +22,13 @@ use (
 	./challenges/cache-stale-directive-bypass
 	./challenges/cache-vary-misconfiguration
 	./challenges/discoverable
+	./challenges/firebase-auth-config
+	./challenges/firebase-firestore-rules
+	./challenges/firebase-functions-exposure
+	./challenges/firebase-hosting-misconfiguration
+	./challenges/firebase-remote-config-exposure
+	./challenges/firebase-rtdb-rules
+	./challenges/firebase-storage-rules
 	./challenges/http-misconfigurations
 	./challenges/jwt-alg-none-bypass
 	./challenges/jwt-apple-token-relay
