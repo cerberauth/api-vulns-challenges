@@ -61,6 +61,7 @@ use (
 	./challenges/jwt-jku-header-injection
 	./challenges/jwt-jwk-header-injection
 	./challenges/jwt-jwks-issuer-injection
+	./challenges/jwt-jws-json-serialization
 	./challenges/jwt-kid-command-injection
 	./challenges/jwt-kid-ldap-injection
 	./challenges/jwt-kid-path-traversal
