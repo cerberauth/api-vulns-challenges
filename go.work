@@ -58,6 +58,7 @@ use (
 	./challenges/jwt-null-signature
 	./challenges/jwt-psychic-signature
 	./challenges/jwt-scope-not-validated
+	./challenges/jwt-signature-malleability
 	./challenges/jwt-strong-eddsa-key
 	./challenges/jwt-timestamp-tampering
 	./challenges/jwt-weak-hmac-secret
