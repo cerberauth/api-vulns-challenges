@@ -4,6 +4,7 @@ use (
 	./challenges/api-zombie-version
 	./challenges/auth-not-verified
 	./challenges/auth-unauthenticated-endpoint
+	./challenges/bola-bfla-two-identities
 	./challenges/cache-conditional-validators
 	./challenges/cache-control-directive-validation
 	./challenges/cache-cpdos-header-oversize
