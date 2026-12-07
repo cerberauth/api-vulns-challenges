@@ -45,6 +45,7 @@ use (
 	./challenges/jwt-issuer-confusion
 	./challenges/jwt-issuer-not-validated
 	./challenges/jwt-jku-header-injection
+	./challenges/jwt-jwe-invalid-curve
 	./challenges/jwt-jwk-header-injection
 	./challenges/jwt-jwks-issuer-injection
 	./challenges/jwt-kid-command-injection
