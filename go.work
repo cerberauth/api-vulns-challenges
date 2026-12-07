@@ -76,6 +76,7 @@ use (
 	./challenges/jwt-x5c-x5u-header-injection
 	./challenges/open-redirect
 	./challenges/mass-assignment-readonly
+	./challenges/openapi-response-conformance
 	./challenges/proxy-cache-deception
 	./challenges/proxy-client-ip-spoofing
 	./challenges/proxy-cors-misconfiguration
