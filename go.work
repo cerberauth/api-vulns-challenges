@@ -30,6 +30,7 @@ use (
 	./challenges/firebase-remote-config-exposure
 	./challenges/firebase-rtdb-rules
 	./challenges/firebase-storage-rules
+	./challenges/graphql-misconfigurations
 	./challenges/http-misconfigurations
 	./challenges/injection-sql-error-based
 	./challenges/http-trace-track-enabled
