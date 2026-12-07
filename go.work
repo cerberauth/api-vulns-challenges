@@ -85,6 +85,7 @@ use (
 	./challenges/proxy-template-injection
 	./challenges/proxy-tls-misconfiguration
 	./challenges/proxy-waf-bypass
+	./challenges/ssrf-oast
 	./challenges/strong-api-key
 	./challenges/strong-http-basic
 	./challenges/tls-certificate-misconfiguration
