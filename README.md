@@ -63,6 +63,7 @@ The following challenges are available in this repository:
 - [OpenAPI Insecure Specification](challenges/openapi-insecure-spec)
 - [Cache Poisoning Unkeyed Input Impact](challenges/cache-poisoning-unkeyed-input-impact)
 - [Cache Poisoning URL Parser Discrepancy](challenges/cache-poisoning-url-parser-discrepancy)
+- [Cache Poisoning via Request Smuggling](challenges/cache-poisoning-request-smuggling)
 - [Unauthenticated Endpoint](challenges/auth-unauthenticated-endpoint)
 - [Cache Conditional Validators](challenges/cache-conditional-validators)
 - [Cache Control Directive Validation](challenges/cache-control-directive-validation)
