@@ -68,6 +68,7 @@ The following challenges are available in this repository:
 - [JWT HMAC Confusion Key Formats](challenges/jwt-hmac-confusion-key-formats)
 - [JWT RSA PKCS1 Forgery](challenges/jwt-rsa-pkcs1-forgery)
 - [JWT Signature Malleability](challenges/jwt-signature-malleability)
+- [JWT JWE Invalid Curve](challenges/jwt-jwe-invalid-curve)
 - [Unauthenticated Endpoint](challenges/auth-unauthenticated-endpoint)
 - [Cache Conditional Validators](challenges/cache-conditional-validators)
 - [Cache Control Directive Validation](challenges/cache-control-directive-validation)
