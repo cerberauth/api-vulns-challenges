@@ -129,6 +129,7 @@ The following challenges are available in this repository:
 - [TLS Known CVEs](challenges/tls-known-cves)
 - [TLS Weak DH](challenges/tls-weak-dh)
 - [Verbose Errors and Version Disclosure](challenges/verbose-errors-version-disclosure)
+- [XXE In-Band](challenges/injection-xxe)
 
 ## Contributing
 
