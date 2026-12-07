@@ -35,6 +35,7 @@ use (
 	./challenges/http-trace-track-enabled
 	./challenges/injection-command-reflected
 	./challenges/injection-xxe
+	./challenges/injection-crlf-response-splitting
 	./challenges/jwt-alg-none-bypass
 	./challenges/jwt-apple-token-relay
 	./challenges/jwt-blank-secret

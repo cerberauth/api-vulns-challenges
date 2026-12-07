@@ -45,6 +45,7 @@ The following challenges are available in this repository:
 - [SQL Injection Error-Based](challenges/injection-sql-error-based)
 - [HTTP TRACE / TRACK Enabled](challenges/http-trace-track-enabled)
 - [Command Injection Reflected](challenges/injection-command-reflected)
+- [CRLF Response Splitting](challenges/injection-crlf-response-splitting)
 - [Unauthenticated Endpoint](challenges/auth-unauthenticated-endpoint)
 - [Cache Conditional Validators](challenges/cache-conditional-validators)
 - [Cache Control Directive Validation](challenges/cache-control-directive-validation)
