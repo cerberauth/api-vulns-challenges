@@ -55,6 +55,7 @@ The following challenges are available in this repository:
 - [Missing Rate Limiting](challenges/rate-limit-missing)
 - [Response Sensitive Data Exposure](challenges/response-sensitive-data-exposure)
 - [BOLA / BFLA Two Identities](challenges/bola-bfla-two-identities)
+- [Mass Assignment Read-Only Properties](challenges/mass-assignment-readonly)
 - [Unauthenticated Endpoint](challenges/auth-unauthenticated-endpoint)
 - [Cache Conditional Validators](challenges/cache-conditional-validators)
 - [Cache Control Directive Validation](challenges/cache-control-directive-validation)
