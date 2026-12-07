@@ -136,6 +136,7 @@ The following challenges are available in this repository:
 - [TLS Weak DH](challenges/tls-weak-dh)
 - [Verbose Errors and Version Disclosure](challenges/verbose-errors-version-disclosure)
 - [XXE In-Band](challenges/injection-xxe)
+- [WebSocket Misconfigurations](challenges/websocket-misconfigurations)
 
 ## Contributing
 
