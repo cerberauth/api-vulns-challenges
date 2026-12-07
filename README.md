@@ -60,6 +60,7 @@ The following challenges are available in this repository:
 - [OIDC Authorization Server Posture](challenges/oidc-authorization-server-posture)
 - [MCP Server Misconfiguration](challenges/mcp-server-misconfiguration)
 - [LLM Endpoint Misconfiguration](challenges/llm-endpoint-misconfiguration)
+- [OpenAPI Insecure Specification](challenges/openapi-insecure-spec)
 - [Unauthenticated Endpoint](challenges/auth-unauthenticated-endpoint)
 - [Cache Conditional Validators](challenges/cache-conditional-validators)
 - [Cache Control Directive Validation](challenges/cache-control-directive-validation)
