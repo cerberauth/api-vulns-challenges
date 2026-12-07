@@ -57,6 +57,7 @@ The following challenges are available in this repository:
 - [BOLA / BFLA Two Identities](challenges/bola-bfla-two-identities)
 - [Mass Assignment Read-Only Properties](challenges/mass-assignment-readonly)
 - [OpenAPI Response Conformance](challenges/openapi-response-conformance)
+- [OIDC Authorization Server Posture](challenges/oidc-authorization-server-posture)
 - [Unauthenticated Endpoint](challenges/auth-unauthenticated-endpoint)
 - [Cache Conditional Validators](challenges/cache-conditional-validators)
 - [Cache Control Directive Validation](challenges/cache-control-directive-validation)
