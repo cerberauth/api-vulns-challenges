@@ -90,6 +90,7 @@ use (
 	./challenges/proxy-waf-bypass
 	./challenges/ssrf-oast
 	./challenges/rate-limit-missing
+	./challenges/response-sensitive-data-exposure
 	./challenges/strong-api-key
 	./challenges/strong-http-basic
 	./challenges/tls-certificate-misconfiguration
