@@ -33,6 +33,7 @@ use (
 	./challenges/http-misconfigurations
 	./challenges/injection-sql-error-based
 	./challenges/http-trace-track-enabled
+	./challenges/injection-command-reflected
 	./challenges/jwt-alg-none-bypass
 	./challenges/jwt-apple-token-relay
 	./challenges/jwt-blank-secret
