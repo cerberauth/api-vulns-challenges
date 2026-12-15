@@ -41,6 +41,7 @@ use (
 	./challenges/http-misconfigurations
 	./challenges/injection-sql-error-based
 	./challenges/http-trace-track-enabled
+	./challenges/http-weak-security-headers
 	./challenges/injection-command-reflected
 	./challenges/injection-xxe
 	./challenges/injection-crlf-response-splitting
