@@ -26,6 +26,7 @@ use (
 	./challenges/cache-sensitive-data-exposure
 	./challenges/cache-stale-directive-bypass
 	./challenges/cache-vary-misconfiguration
+	./challenges/cors-weak-origin-validation
 	./challenges/discoverable
 	./challenges/exposed-files-base-path
 	./challenges/firebase-auth-config
