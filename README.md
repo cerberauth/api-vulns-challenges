@@ -156,6 +156,7 @@ The following challenges are available in this repository:
 - [XXE In-Band](challenges/injection-xxe)
 - [WebSocket Misconfigurations](challenges/websocket-misconfigurations)
 - [Webhook Signature Bypass](challenges/webhook-signature-bypass)
+- [CORS Weak Origin Validation](challenges/cors-weak-origin-validation)
 
 ## Contributing
 
