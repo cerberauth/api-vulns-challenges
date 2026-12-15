@@ -157,6 +157,7 @@ The following challenges are available in this repository:
 - [WebSocket Misconfigurations](challenges/websocket-misconfigurations)
 - [Webhook Signature Bypass](challenges/webhook-signature-bypass)
 - [CORS Weak Origin Validation](challenges/cors-weak-origin-validation)
+- [HTTP Weak Security Headers](challenges/http-weak-security-headers)
 
 ## Contributing
 
