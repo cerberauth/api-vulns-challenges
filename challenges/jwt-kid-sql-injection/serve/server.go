@@ -16,6 +16,8 @@ func initDB() (*sql.DB, error) {
 	if err != nil {
 		return nil, err
 	}
+	// every connection to :memory: opens its own empty database, so keep a single one
+	db.SetMaxOpenConns(1)
 
 	_, err = db.Exec(`CREATE TABLE keys (kid TEXT PRIMARY KEY, secret TEXT NOT NULL)`)
 	if err != nil {
